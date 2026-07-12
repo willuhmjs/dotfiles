@@ -1,0 +1,13 @@
+# Never commit SSH private keys or secrets from $HOME
+.ssh/id_*
+.ssh/homelab
+.ssh/*_rsa
+.ssh/*_ed25519
+.ssh/known_hosts*
+!.ssh/*.pub
+*.pem
+*.key
+.env
+.env.*
+# Machine-specific / tool-managed
+.ssh/config.d/*.local.conf
